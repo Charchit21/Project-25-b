@@ -1,0 +1,24 @@
+<html>
+    <head>
+        <title>
+            Random Number
+        </title>
+    </head>
+    <body>
+        <p>Creation of number</p>
+        <input type="number" id="mynum">
+        <button type="button" onclick="myfunction()">Press</button>
+        <p id="number"></p>
+        <script>
+            function myfunction() {
+                let number = Number(document.getElementById("mynum").value);
+                let result = "";
+                for (let n = 1; n <= 10; n++) {
+                    let i = 1 + (n - 1) * number;
+                    result += i + " ";
+                }
+                document.getElementById("number").innerHTML = result.trim();
+            }
+        </script>
+    </body>
+</html>
